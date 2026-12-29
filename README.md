@@ -1,32 +1,56 @@
-# React + TypeScript + Vite
+# AETHER — Interactive 3D AI Workspace
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive 3D AI workspace interface built with **React 19**, **TypeScript**, **Three.js / React Three Fiber**, **Tailwind CSS v4**, **Framer Motion**, and **GSAP**.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **3D Hero Scene** (`HeroScene.tsx`) powered by Three.js and React Three Fiber
+- **Conversational AI Chat Interface** (`ChatInterface.tsx`, `MessageContent.tsx`)
+- **AI Tools Hub** (`AIToolsSection.tsx`)
+- **Multi-View Navigation** with Explore, Features, About pages and a Settings modal
+- **Smooth Motion Choreography** built with Framer Motion and GSAP
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React 19, TypeScript, Vite 8, Tailwind CSS v4
+- **3D & Animation:** Three.js, React Three Fiber, Framer Motion, GSAP
+- **Icons & Tooling:** Lucide React, Oxlint
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+```bash
+# Install dependencies
+npm install
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+# Start the development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Run linter
+npm run lint
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── chat/       # ChatInterface, MessageContent
+│   ├── hero/       # Hero section
+│   ├── layout/     # Layout shell
+│   ├── pages/      # About, Explore, Features, SettingsModal
+│   ├── three/      # HeroScene (React Three Fiber)
+│   ├── tools/      # AIToolsSection
+│   └── ui/         # Shared UI primitives
+├── data/
+├── hooks/
+├── types/
+├── App.tsx
+└── main.tsx
+```
+
+---
+
+Built by [Vardhan Boddapati](https://github.com/boddapativardhanchowdary).
